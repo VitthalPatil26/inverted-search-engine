@@ -1,0 +1,3 @@
+ C programming uses pointers and functions.
+Embedded systems use microcontrollers.
+Linked lists manage dynamic memory. 

@@ -1,0 +1,10 @@
+# Compiled executables
+a.out
+inverted_search
+
+# Vim swap files
+*.swp
+*.swo
+
+# Object files
+*.o

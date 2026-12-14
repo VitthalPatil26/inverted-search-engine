@@ -1,0 +1,3 @@
+Software development requires logical thinking.
+Embedded programming uses C language.
+Hash tables provide efficient searching.

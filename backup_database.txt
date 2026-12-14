@@ -1,0 +1,14 @@
+#0#Are::1#f1.txt:1#
+#0#are::2#f1.txt:1,f2.txt:2#
+#0#am::1#f2.txt:1#
+#2#comming::1#f1.txt:1#
+#2#class::1#f1.txt:1#
+#2#c::1#f2.txt:1#
+#8#I::1#f2.txt:1#
+#8#in::1#f2.txt:1#
+#11#learning::1#f2.txt:1#
+#11#linux::1#f2.txt:1#
+#15#programming::1#f2.txt:1#
+#19#to::1#f1.txt:1#
+#19#tomorrow::1#f1.txt:1#
+#24#you::1#f1.txt:1#
