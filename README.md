@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Inverted Search Engine Using C
 
 ## 📌 Project Overview
@@ -156,3 +157,7 @@ Through this project, I gained practical experience in:
 Electronics and Instrumentation Engineering
 
 **Areas of Interest:** Embedded Systems, C Programming, Data Structures and Problem Solving.
+=======
+# inverted-search-engine
+A C-based Inverted Search Engine using Hash Tables and Linked Lists to efficiently search and index words across multiple text files.
+>>>>>>> 702350b4e3dff3189c7c7a58c683b2543760e317
